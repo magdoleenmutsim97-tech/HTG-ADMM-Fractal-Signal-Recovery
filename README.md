@@ -1,6 +1,8 @@
 # HTG-ADMM: Sparse Signal Recovery on Non-Spectral Self-Similar Measures
 
-Official reproducible Python implementation and numerical benchmarks for the manuscript:
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24686225.svg)](https://doi.org/10.5281/zenodo.24686225)
+
+Official reproducible Python implementation and numerical benchmarks for the manuscript:  
 **"A Measure-Calibrated Hybrid Tree-Greedy and Augmented Lagrangian Framework for Sparse Signal Recovery on Non-Spectral Self-Similar Measures"**  
 **Author:** Magdoleen Mutseam Mudawi (Department of Mathematics, Sudan International University)
 
@@ -17,9 +19,11 @@ Self-similar fractal measures—such as the classical middle-third Cantor measur
 
 ## Repository Contents
 - `htg-admm.ipynb`: Unified reproducible Jupyter/Kaggle notebook generating all synchronized benchmark tables (`Table 1`–`Table 3`), oracle parameter sweeps, paired confidence intervals, and 300-DPI figures.
-- `main.tex`: Complete LaTeX manuscript source file.
 - `fractal_signal_recovery_upgraded.png`: Synchronized relative $L^2(\mu)$ error and 9-run median CPU time on biased non-frame Cantor measures ($\rho = 1/4, p = [0.3, 0.7]$).
 - `snr_and_largescale_benchmark.png`: $10$–$35\text{ dB}$ SNR sweep ($N = 512$) and 15-run median runtime comparison at $N = 4096$ (including OMP, CoSaMP, IRL1, and Full $\ell_1$ ADMM).
+
+## Citation & Archival DOI
+Archived permanently on Zenodo: https://doi.org/10.5281/zenodo.24686225
 
 ## Requirements
 - Python 3.8+ (`numpy`, `scipy`, `pandas`, `matplotlib`)
